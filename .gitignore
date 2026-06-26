@@ -1,0 +1,8 @@
+node_modules/
+results/
+results_playwright/
+results_spider/
+results_crawl4ai/
+__pycache__/
+*.pyc
+.env
